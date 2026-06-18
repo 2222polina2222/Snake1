@@ -209,7 +209,7 @@ function moveSnake(){
         score++;
 
         scoreText.innerHTML =
-        "Punkte: " + score + " / 69";
+        "Punkte: " + score + " / 20";
 
         newFood();
 
@@ -235,7 +235,7 @@ function moveSnake(){
         score++;
 
         scoreText.innerHTML =
-        "Punkte: " + score + " / 69";
+        "Punkte: " + score + " / 20";
 
         specialItem = null;
 
@@ -292,7 +292,7 @@ function update(){
 
     if(
 
-        score>=69 &&
+        score>=20 &&
         !infiniteMode
 
     ){
